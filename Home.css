@@ -1,4 +1,5 @@
-body{
+*{
     background-color: #e6ebf2;
     font-family: 'Roboto', sans-serif;
+    display: flex;
 }
